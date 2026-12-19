@@ -1,0 +1,374 @@
+{
+  "rates": {
+    "sampath": {
+      "exchange": {
+        "USD": {
+          "buy": 329.25,
+          "sell": 337.25
+        },
+        "GBP": {
+          "buy": 420.0472,
+          "sell": 433.0061
+        },
+        "EUR": {
+          "buy": 351.4822,
+          "sell": 363.8723
+        },
+        "JPY": {
+          "buy": 2.0311,
+          "sell": 2.1032
+        },
+        "AUD": {
+          "buy": 210.9719,
+          "sell": 219.5871
+        },
+        "INR": {
+          "buy": 3.5496,
+          "sell": 3.675
+        }
+      },
+      "exchange_url": "https://www.sampath.lk/api/exchange-rates"
+    },
+    "hnb": {
+      "exchange": {
+        "AUD": {
+          "buy": 211.2199,
+          "sell": 219.4148
+        },
+        "GBP": {
+          "buy": 420.1788,
+          "sell": 431.9321
+        },
+        "EUR": {
+          "buy": 351.635,
+          "sell": 362.7366
+        },
+        "INR": {
+          "buy": 3.4466,
+          "sell": 3.8098
+        },
+        "JPY": {
+          "buy": 2.0362,
+          "sell": 2.093
+        },
+        "USD": {
+          "buy": 329.4,
+          "sell": 336.65
+        }
+      },
+      "exchange_url": "https://venus.hnb.lk/api/get_exchange_rates_contents_web"
+    },
+    "comb": {
+      "exchange": {
+        "USD": {
+          "buy": 329.0,
+          "sell": 337.0
+        },
+        "EUR": {
+          "buy": 351.52,
+          "sell": 363.44
+        },
+        "GBP": {
+          "buy": 419.46,
+          "sell": 433.03
+        },
+        "JPY": {
+          "buy": 2.0347,
+          "sell": 2.0971
+        },
+        "AUD": {
+          "buy": 209.24,
+          "sell": 221.07
+        },
+        "INR": {
+          "buy": 3.14,
+          "sell": 3.77
+        }
+      },
+      "exchange_url": "https://www.combank.lk/rates-tariff"
+    },
+    "boc": {
+      "exchange": {
+        "AUD": {
+          "buy": 208.418,
+          "sell": 221.5382
+        },
+        "EUR": {
+          "buy": 350.4128,
+          "sell": 363.7582
+        },
+        "GBP": {
+          "buy": 419.581,
+          "sell": 433.467
+        },
+        "INR": {
+          "buy": 3.2607,
+          "sell": 3.8657
+        },
+        "JPY": {
+          "buy": 2.0275,
+          "sell": 2.1107
+        },
+        "USD": {
+          "buy": 328.75,
+          "sell": 337.75
+        }
+      },
+      "exchange_url": "https://www.boc.lk/rates-tariff"
+    },
+    "peoples": {
+      "exchange": {
+        "USD": {
+          "buy": 329.3186,
+          "sell": 338.8637
+        },
+        "JPY": {
+          "buy": 2.0798,
+          "sell": 2.1505
+        },
+        "GBP": {
+          "buy": 444.1198,
+          "sell": 456.3399
+        },
+        "EUR": {
+          "buy": 382.8686,
+          "sell": 394.8218
+        },
+        "AUD": {
+          "buy": 234.3562,
+          "sell": 243.9315
+        },
+        "INR": {
+          "buy": 3.4244,
+          "sell": 3.5586
+        }
+      },
+      "exchange_url": "https://www.peoplesbank.lk/exchange-rates/"
+    },
+    "seylan": {
+      "exchange": {
+        "USD": {
+          "buy": 329.75,
+          "sell": 336.75
+        },
+        "GBP": {
+          "buy": 417.7286,
+          "sell": 435.5545
+        },
+        "EUR": {
+          "buy": 350.3488,
+          "sell": 365.3542
+        },
+        "JPY": {
+          "buy": 2.0205,
+          "sell": 2.117
+        },
+        "AUD": {
+          "buy": 209.3879,
+          "sell": 221.7929
+        },
+        "INR": {
+          "buy": 3.2526,
+          "sell": 4.0192
+        }
+      },
+      "exchange_url": "https://www.seylan.lk/exchange-rates"
+    },
+    "dfcc": {
+      "exchange": {
+        "USD": {
+          "buy": 324.0,
+          "sell": 324.0
+        },
+        "GBP": {
+          "buy": 431.98,
+          "sell": 432.48
+        },
+        "JPY": {
+          "buy": 2.004,
+          "sell": 2.014
+        },
+        "AUD": {
+          "buy": 226.63,
+          "sell": 227.13
+        },
+        "EUR": {
+          "buy": 371.75,
+          "sell": 372.25
+        },
+        "INR": {
+          "buy": 3.05,
+          "sell": 3.05
+        }
+      },
+      "exchange_url": "https://www.dfcc.lk/rates-and-tariff/exchange-rates"
+    },
+    "ndb": {
+      "exchange": {
+        "AUD": {
+          "buy": 209.04,
+          "sell": 221.52
+        },
+        "EUR": {
+          "buy": 350.96,
+          "sell": 363.95
+        },
+        "INR": {
+          "buy": 3.55,
+          "sell": 3.67
+        },
+        "JPY": {
+          "buy": 2.0295,
+          "sell": 2.1045
+        },
+        "GBP": {
+          "buy": 418.78,
+          "sell": 433.63
+        },
+        "USD": {
+          "buy": 328.6,
+          "sell": 337.6
+        }
+      },
+      "exchange_url": "https://www.ndbbank.com/rates/exchange-rates"
+    },
+    "ntb": {
+      "exchange": {
+        "USD": {
+          "buy": 327.88,
+          "sell": 338.62
+        },
+        "GBP": {
+          "buy": 417.46,
+          "sell": 435.56
+        },
+        "EUR": {
+          "buy": 346.87,
+          "sell": 368.42
+        },
+        "JPY": {
+          "buy": 2.02,
+          "sell": 2.11
+        },
+        "AUD": {
+          "buy": 209.38,
+          "sell": 221.51
+        },
+        "INR": {
+          "buy": 3.34,
+          "sell": 3.88
+        }
+      },
+      "exchange_url": "https://www.nationstrust.com/exchange-rates"
+    },
+    "pabc": {
+      "exchange": {
+        "USD": {
+          "buy": 330.0,
+          "sell": 340.0
+        },
+        "GBP": {
+          "buy": 442.89,
+          "sell": 456.688
+        },
+        "AUD": {
+          "buy": 232.29,
+          "sell": 246.126
+        },
+        "EUR": {
+          "buy": 382.01,
+          "sell": 395.998
+        },
+        "JPY": {
+          "buy": 2.05,
+          "sell": 2.15
+        },
+        "INR": {
+          "buy": 2.86,
+          "sell": 3.5875
+        }
+      },
+      "exchange_url": "https://www.pabcbank.com/treasury/exchange-rate/"
+    },
+    "stanchart": {
+      "exchange": {
+        "AUD": {
+          "buy": 228.88,
+          "sell": 242.79
+        },
+        "EUR": {
+          "buy": 375.07,
+          "sell": 397.87
+        },
+        "GBP": {
+          "buy": 438.2,
+          "sell": 464.84
+        },
+        "INR": {
+          "buy": 3.4161,
+          "sell": 3.6245
+        },
+        "JPY": {
+          "buy": 2.0259,
+          "sell": 2.1492
+        },
+        "USD": {
+          "buy": 329.5,
+          "sell": 340.5
+        }
+      },
+      "exchange_url": "https://av.sc.com/lk/content/docs/lk-exchange-rates.pdf"
+    },
+    "nsb": {
+      "exchange": {
+        "USD": {
+          "buy": 325.75,
+          "sell": 329.25
+        },
+        "EUR": {
+          "buy": 344.7272,
+          "sell": 351.8272
+        },
+        "GBP": {
+          "buy": 413.4434,
+          "sell": 419.7434
+        },
+        "AUD": {
+          "buy": 206.2962,
+          "sell": 210.6962
+        }
+      },
+      "exchange_url": "https://www.nsb.lk/rates-tarriffs/nsb-exchange-rates/"
+    },
+    "union": {
+      "exchange": {
+        "USD": {
+          "buy": 329.5,
+          "sell": 337.5
+        },
+        "EUR": {
+          "buy": 352.8945,
+          "sell": 364.1963
+        },
+        "GBP": {
+          "buy": 417.9378,
+          "sell": 432.5063
+        },
+        "INR": {
+          "buy": 3.5581,
+          "sell": 3.669
+        },
+        "AUD": {
+          "buy": 211.6379,
+          "sell": 219.51
+        },
+        "JPY": {
+          "buy": 2.0352,
+          "sell": 2.0978
+        }
+      },
+      "exchange_url": "https://www.unionb.com/exchange-rates/"
+    }
+  },
+  "last_updated": "2026-12-19T15:44:31.837696+00:00"
+}
